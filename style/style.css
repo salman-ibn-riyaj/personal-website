@@ -18,12 +18,9 @@ h3 {
 
 header {
     margin-bottom: 100px;
-    background-color: white;
+    background-color: rgba(255, 255, 255, 1);
 }
 
-#lwp {
-    margin-bottom: 90px;
-}
 
 .roboto-font {
     font-family: "Roboto", sans-serif;
@@ -103,6 +100,23 @@ nav {
     border-radius: 15px;
 }
 
+.footer{
+    position: relative;
+}
+
+#footer-btn{
+    position: absolute;
+    top: 40%;
+    right: 20%;
+}
+.work-inquiry{
+    position: absolute;
+    top: 35%;
+    left: 20%;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
 
 
 
@@ -149,6 +163,19 @@ nav {
         grid-template-columns: repeat(1, 1fr);
         padding: .5rem;
     }
+
+    #footer-btn{
+    position: absolute;
+    top: 25%;
+    right: 20%;
+}
+.work-inquiry{
+    position: absolute;
+    top: 30%;
+    left: 20%;
+    font-size: 1rem;
+    font-weight: bold;
+}
 }
 
 
