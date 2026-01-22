@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss"
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    margin-bottom: 100px;
+    background-color: white;
+}
+
+#lwp {
+    margin-bottom: 90px;
+}
+
+.roboto-font {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+
+
+
+
+
+
+
+/* Navbar section style start from here  */
+ul {
+    list-style-type: none;
+    display: flex;
+    /* justify-content: space-around; */
+    gap: 1rem;
+    margin-right: 2.5rem;
+
+}
+
+ul li a {
+    text-decoration: none;
+    color: #3C3C3C;
+    font-size: medium;
+}
+
+nav {
+    display: flex;
+    justify-content: end;
+    padding: 2rem 0;
+
+}
+
+
+
+
+/* hero section style start from here  */
+.hero-figure {
+    position: relative;
+}
+
+.me-image {
+    position: absolute;
+    width: 30%;
+    top: 10%;
+    left: 10%;
+
+}
+
+.hero-section {
+    gap: 20rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* .hero-article{
+    max-width: 21.87rem;
+} */
+
+/* latext update section style*/
+.project-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.project-card {
+    box-shadow: 2px 1px 30px 1px rgba(128, 128, 128, 0.299);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+
+
+
+/* Responsive start from here  */
+@media screen and (max-width: 576px) {
+    nav {
+        justify-content: center;
+    }
+
+    ul {
+        margin-right: 0;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        justify-items: center;
+        gap: 30px;
+        justify-content: center;
+        margin-bottom: 30px;
+
+    }
+
+    .hero-article {
+        max-width: 300px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .hero-figure {
+        margin-left: 130px;
+
+
+    }
+
+    .hero-section-2 {
+        flex-direction: column;
+    }
+
+    #hero-figure-2 {
+        display: none;
+    }
+
+    .project-card-container {
+        grid-template-columns: repeat(1, 1fr);
+        padding: .5rem;
+    }
+}
+
+
+@media screen and (min-width: 576px) and (max-width: 992px) {
+    nav {
+        justify-content: center;
+    }
+
+    ul {
+        margin-right: 0;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        justify-items: center;
+        gap: 30px;
+        justify-content: center;
+        margin-bottom: 30px;
+
+    }
+
+    .hero-figure {
+        margin-left: 130px;
+
+
+    }
+
+    .hero-section-2 {
+        flex-direction: column;
+    }
+
+    #hero-figure-2 {
+        display: none;
+    }
+
+    #hero-article-2 {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .project-card-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: .5rem;
+        
+    }
+}
